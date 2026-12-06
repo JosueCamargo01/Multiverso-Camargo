@@ -22,8 +22,8 @@
 		"denounced": "Suas acusações não determinarão o destino de Dystopia. Seguiremos nosso próprio caminho.",
 		"declaringFriendship": "Que nossa amizade seja construída sobre o respeito mútuo e a liberdade de nossos povos.",
 
-		"outerColor": [16,16,16],
-		"innerColor": [255,200,200],
+		"outerColor": [20, 45, 100],
+		"innerColor": [192, 192, 192],
 		"unique": "MANIFEST_DESTINY",
 		"cities": ["The Hive","Q'Throczan","Q'Chovex","Q'Imphet","Q'Omphead","Q'Grecoks","Q'Vrelzieks","Q'Vronens","Q'Aerlae",
 			"Q'Phulnoith","Q'Creved","Q'Xirqen","Q'Gax","Q'Threqals","Q'Bhilmuk","Q'Mazea","Q'Zomirs","Q'Drorkrex","Q'Honkrath",
