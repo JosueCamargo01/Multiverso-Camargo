@@ -62,5 +62,74 @@
 		    "Esperantia",
 		    "Eternia"
 		]
+	},
+	{
+		"name": "Eclipsia",
+		"leaderName": "Stella Leblanc",
+		"adjective": [
+			"eclipsian",
+			"eclipsiano"
+		],
+		"startBias": [],
+		"preferredVictoryType": "Domination",
+		"startIntroPart1": "Somos a esperança. Viva Eclipsia!",
+		"startIntroPart2": "Quando tudo parecia perdido, nosso povo encontrou forças para se erguer. Dessa esperança nasceu Eclipsia, carregando a responsabilidade de conduzir o mundo a uma nova era. Estenderemos nossas mãos àqueles que compartilharem de nossa missão, mas jamais permitiremos que alguém impeça nosso destino. A humanidade encontrará sua salvação, e nós seremos implacáveis em alcançá-la.",
+		"declaringWar": "Oferecemos a oportunidade de construir um futuro conosco. Agora, diante de sua recusa, avançaremos. Nossa missão não admite obstáculos.",
+		"attacked": "Escolheu enfrentar a última esperança deste mundo. Eclipsia não recuará.",
+		"defeated": "Talvez tenhamos perdido nossas cidades, mas a esperança que nos trouxe até aqui não morrerá conosco.",
+		"introduction": "Sou Stella Leblanc, líder de Eclipsia. Nosso povo se ergueu quando toda esperança parecia perdida. Que sua nação encontre um lugar no futuro que construiremos.",
+		"neutralHello": "Saudações. O futuro não espera. Em que podemos avançar juntos?",
+		"hateHello": "Nossa paciência não é infinita. Diga o que veio propor.",
+		"tradeRequest": "O progresso exige recursos e cooperação. Temos uma proposta que pode aproximar nossos povos.",
+		"denounced": "Suas acusações não alterarão nossa missão. O tempo revelará quem estava certo.",
+		"declaringFriendship": "Que esta amizade seja um compromisso com o futuro e uma esperança compartilhada.",
+		"outerColor": [
+			47,
+			49,
+			54
+		],
+		"innerColor": [
+			114,
+			70,
+			166
+		],
+		"uniqueName": "A Última Esperança",
+		"uniques": [
+			"[+20]% Strength <when attacking>",
+			"[+15]% Production when constructing [Military] units [in all cities]",
+			"[+10]% [Science]"
+		],
+		"cities": [
+			"Aeternis",
+			"Ultima",
+			"Noxara",
+			"Ascendia",
+			"Imperia",
+			"Salvatoria",
+			"Vesperis",
+			"Nocturnia",
+			"Obsidiana",
+			"Umbra",
+			"Astraea",
+			"Dominia",
+			"Elysion",
+			"Praetoria",
+			"Nexoria",
+			"Divinitas",
+			"Erebus",
+			"Sol Invictus",
+			"Astra Nova",
+			"Lux Aeterna",
+			"Victoria",
+			"Caelestis",
+			"Requiem",
+			"Oraculum",
+			"Fidelis",
+			"Sancturia",
+			"Invicta",
+			"Exaltia",
+			"Resurgentia",
+			"Gloria"
+		]
 	}
 ]

@@ -1,12 +1,19 @@
 
 game.png
-size: 100, 100
+size: 256, 128
 format: RGBA8888
 filter: Linear, Linear
 repeat: none
 NationIcons/Dystopia
   rotate: false
-  xy: 0, 0
+  xy: 4, 4
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Eclipsia
+  rotate: false
+  xy: 108, 4
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
