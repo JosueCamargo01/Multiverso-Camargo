@@ -7,27 +7,20 @@
 		"preferredVictoryType": "Cultural",
 		
 		"startIntroPart1": "Bem-vindo à Dystopia!",
-		"startIntroPart2": "This is an overpowered joke nation just as an example for the mods feature. Set Phasers to Obliterate!!",
+		"startIntroPart2": "Nosso povo caminha unido, confiante em sua liderança e dedicado à construção de um futuro próspero. Não desejamos governar outras nações, mas jamais aceitaremos que governem nosso destino. Que nossa cultura inspire respeito e que nossa força proteja a liberdade de Dystopia.",
 		
-		"declaringWar": "Resistance is futile! Prepare to be assimilated!",
-		"attacked": "You want to play? Very funny!",
-		"defeated": "How is it possible that those Apes hurt us? The galactic senate will take care of them.",
-		"introduction": "As superior galactic entities, you are not worthy of our attention.",
+		"declaringWar": "Nossa paciência tem limites. A diplomacia se esgotou, e agora defenderemos nossos interesses pela força.",
+		"attacked": "Confundiu nossa serenidade com fraqueza. Encontrará um povo unido e preparado para defender sua terra.",
+		"defeated": "Podem tomar nossas cidades, mas jamais apagar a memória de um povo que permaneceu unido até o fim.",
+		"introduction": "Sou Josue Camargo, líder de Dystopia. Respeitaremos sua soberania enquanto respeitar a nossa. Que nossos povos prosperem em paz.",
 		
-		"neutralHello": "How are you doing?",
-		//"neutralLetsHearIt": ["Go on.","What do you say?","You may begin."],
-		//"neutralNo": ["We absolutely refuse.","No!","I refuse."],
-		//"neutralYes": ["Very good.","Of course, yes.","That is very good."],
+		"neutralHello": "Saudações. Em que podemos contribuir para uma convivência próspera?",
 
-		"hateHello": "What do you want now?",
-		//"hateLetsHearIt": ["Speak!","What do you say?","Go on."],
-		//"hateNo": ["That is not possible!","We are not agreeing to that!","I beg your pardon?"],
-		//"hateYes": ["That is fine.","That is good enough.","Very well..."],
+		"hateHello": "Nossa cortesia não deve ser confundida com confiança. O que deseja?",
 		
-		//"afterPeace": "Very well, all that fighting was getting boring anyway.",
-		"tradeRequest": "We bestow you the honor of this trade offer.",
-		"denounced": "The accusations of primitive lifeforms are beneath us.",
-		"declaringfriendship": "Let us become like friends!",
+		"tradeRequest": "A prosperidade não precisa ser uma conquista solitária. Temos uma proposta que pode beneficiar nossos povos.",
+		"denounced": "Suas acusações não determinarão o destino de Dystopia. Seguiremos nosso próprio caminho.",
+		"declaringFriendship": "Que nossa amizade seja construída sobre o respeito mútuo e a liberdade de nossos povos.",
 
 		"outerColor": [16,16,16],
 		"innerColor": [255,200,200],
