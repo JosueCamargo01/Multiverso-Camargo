@@ -24,7 +24,12 @@
 
 		"outerColor": [20, 45, 100],
 		"innerColor": [192, 192, 192],
-		"unique": "MANIFEST_DESTINY",
+		"uniqueName": "Soberania Inabalável",
+		"uniques": [
+			"[+20]% Strength <when defending>",
+			"[+15]% Strength for cities",
+			"[+15]% [Culture]"
+		],
 		"cities": ["The Hive","Q'Throczan","Q'Chovex","Q'Imphet","Q'Omphead","Q'Grecoks","Q'Vrelzieks","Q'Vronens","Q'Aerlae",
 			"Q'Phulnoith","Q'Creved","Q'Xirqen","Q'Gax","Q'Threqals","Q'Bhilmuk","Q'Mazea","Q'Zomirs","Q'Drorkrex","Q'Honkrath",
 			"Q'Zulgra","Q'Vahars","Q'Crindith","Q'Raavraes","Q'Bhoknais","Qho'Qru","Q'Dateatz","Q'Elnad","Q'Izien","Qol'Ell",
