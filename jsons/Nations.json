@@ -30,9 +30,37 @@
 			"[+15]% Strength for cities",
 			"[+15]% [Culture]"
 		],
-		"cities": ["Utopia","Q'Throczan","Q'Chovex","Q'Imphet","Q'Omphead","Q'Grecoks","Q'Vrelzieks","Q'Vronens","Q'Aerlae",
-			"Q'Phulnoith","Q'Creved","Q'Xirqen","Q'Gax","Q'Threqals","Q'Bhilmuk","Q'Mazea","Q'Zomirs","Q'Drorkrex","Q'Honkrath",
-			"Q'Zulgra","Q'Vahars","Q'Crindith","Q'Raavraes","Q'Bhoknais","Qho'Qru","Q'Dateatz","Q'Elnad","Q'Izien","Qol'Ell",
-			"Q'Dhihien","Q'Naquiel","Q'Ugneon","Q'Straquks","Q'Nulptr","Q'Ohfahl"]
+		"cities": [
+		    "Utopia",
+		    "Elysia",
+		    "Aurora",
+		    "Valoria",
+		    "Arcadia",
+		    "Serenia",
+		    "Aeternum",
+		    "Novaria",
+		    "Celestia",
+		    "Libertas",
+		    "Vesperia",
+		    "Concordia",
+		    "Aurelia",
+		    "Melancholia",
+		    "Solaria",
+		    "Vigília",
+		    "Altherys",
+		    "Silveria",
+		    "Fortuna",
+		    "Noveria",
+		    "Astoria",
+		    "Veridian",
+		    "Altamira",
+		    "Lunaris",
+		    "Eryndor",
+		    "Harmonia",
+		    "Aequitas",
+		    "Thaloria",
+		    "Esperantia",
+		    "Eternia"
+		]
 	}
 ]
