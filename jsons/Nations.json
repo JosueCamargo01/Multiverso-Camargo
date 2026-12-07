@@ -131,5 +131,76 @@
 			"Resurgentia",
 			"Gloria"
 		]
+	},
+	{
+		"name": "Vipersuice",
+		"leaderName": "Arthur Blackwood",
+		"adjective": [
+			"vipersuician",
+			"vipersuiciano"
+		],
+		"startBias": [
+			"Jungle"
+		],
+		"preferredVictoryType": "Domination",
+		"startIntroPart1": "A víbora aguarda em silêncio, mas seu veneno está sempre pronto.",
+		"startIntroPart2": "O mundo pertence àqueles que compreendem o verdadeiro valor do poder. Enquanto outras nações desperdiçam suas forças em conflitos e promessas, Vipersuice observa, aprende e aguarda. Nossas alianças servirão aos nossos interesses, e nossos inimigos descobrirão, tarde demais, que jamais estivemos indefesos. Não desejamos salvar o mundo. Desejamos governá-lo.",
+		"declaringWar": "A espera terminou. Enquanto observava nossas palavras, deixou de perceber nossas presas. Agora conhecerá o veneno de Vipersuice.",
+		"attacked": "Atacar uma víbora é uma escolha curiosa. Espero que esteja preparado para as consequências.",
+		"defeated": "Até uma víbora pode ser vencida. Mas não confunda nossa queda com o fim de nossa influência.",
+		"introduction": "Arthur Blackwood, ao seu dispor. Vipersuice valoriza relações que tragam benefícios mútuos. Estou certo de que encontraremos algum interesse em comum.",
+		"neutralHello": "Que prazer recebê-lo. O que tem a oferecer?",
+		"hateHello": "Ainda insiste em nos procurar? Seja breve.",
+		"tradeRequest": "Tenho uma proposta interessante. Creio que ambos poderemos tirar proveito dela.",
+		"denounced": "Palavras são armas frágeis. Veremos quanto valem quando o silêncio terminar.",
+		"declaringFriendship": "Que nossa amizade seja tão duradoura quanto os interesses que nos unem.",
+		"outerColor": [
+			165,
+			32,
+			52
+		],
+		"innerColor": [
+			20,
+			20,
+			20
+		],
+		"uniqueName": "Veneno da Víbora",
+		"uniques": [
+			"[+25]% Strength <vs [Wounded] units>",
+			"[+1] Movement <for [{Military} {Land}] units>",
+			"[+25]% spy effectiveness [in all cities]"
+		],
+		"cities": [
+			"Blackthorn",
+			"Arkeio",
+			"Venomhold",
+			"Blackhaven",
+			"Serpentis",
+			"Crimsonfell",
+			"Nightfang",
+			"Blackwood",
+			"Vesperhold",
+			"Darkspire",
+			"Ravenmoor",
+			"Shadowcrest",
+			"Ironfang",
+			"Ashford",
+			"Grimwood",
+			"Dreadmoor",
+			"Thornwick",
+			"Ravenhurst",
+			"Viperheim",
+			"Bloodridge",
+			"Duskhaven",
+			"Hollowmere",
+			"Ravenshade",
+			"Stormwick",
+			"Darkmere",
+			"Ironhurst",
+			"Fangmoor",
+			"Nightwick",
+			"Ashenhold",
+			"Thornwall"
+		]
 	}
 ]
